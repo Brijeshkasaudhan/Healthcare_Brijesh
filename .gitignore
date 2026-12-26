@@ -23,3 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .workspace/
+
+# Environment & secret files
+.env
+.env.*
+*.env
